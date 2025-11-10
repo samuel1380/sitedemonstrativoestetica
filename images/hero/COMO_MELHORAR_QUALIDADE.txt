@@ -1,0 +1,102 @@
+═══════════════════════════════════════════════════════════════
+  COMO MELHORAR A QUALIDADE DA IMAGEM DO BANNER
+═══════════════════════════════════════════════════════════════
+
+❌ PROBLEMA ATUAL:
+A imagem "banner-principal.jpg" tem apenas 30KB
+Isso é MUITO PEQUENO para uma tela de computador!
+Por isso aparece com baixa qualidade/pixelada.
+
+✅ SOLUÇÃO:
+Você precisa SUBSTITUIR a imagem por uma de MAIOR QUALIDADE.
+
+═══════════════════════════════════════════════════════════════
+  ESPECIFICAÇÕES DA NOVA IMAGEM:
+═══════════════════════════════════════════════════════════════
+
+📐 RESOLUÇÃO MÍNIMA: 1920x1080 pixels (Full HD)
+📐 RESOLUÇÃO IDEAL: 2560x1440 pixels (2K) ou maior
+
+💾 TAMANHO DO ARQUIVO: 
+   - Mínimo: 200KB
+   - Ideal: 300KB - 800KB
+   - Máximo: 1MB (para não deixar o site lento)
+
+📁 FORMATO: JPG (JPEG)
+
+🎨 QUALIDADE: 85-90% ao salvar
+
+═══════════════════════════════════════════════════════════════
+  PASSO A PASSO:
+═══════════════════════════════════════════════════════════════
+
+1. ENCONTRE UMA IMAGEM DE ALTA QUALIDADE
+   Sites recomendados:
+   • Unsplash.com (fotos profissionais gratuitas)
+   • Pexels.com (alta resolução)
+   • Pixabay.com (imagens livres)
+   
+   Busque por:
+   - "beauty salon"
+   - "aesthetic clinic"
+   - "spa treatment"
+   - "beauty treatment"
+
+2. BAIXE A IMAGEM EM ALTA RESOLUÇÃO
+   - Escolha o tamanho "Large" ou "Original"
+   - Certifique-se que tem pelo menos 1920x1080px
+
+3. OTIMIZE A IMAGEM (IMPORTANTE!)
+   Use um desses sites:
+   
+   🔧 TinyJPG.com
+   - Arraste sua imagem
+   - Baixe a versão otimizada
+   
+   🔧 Squoosh.app
+   - Faça upload da imagem
+   - Ajuste qualidade para 85-90
+   - Baixe
+
+4. RENOMEIE O ARQUIVO
+   - Nome EXATO: banner-principal.jpg
+   - Tudo em minúsculo
+   - Sem espaços
+
+5. SUBSTITUA A IMAGEM
+   - Delete a imagem antiga desta pasta
+   - Cole a nova imagem aqui
+   - Nome: banner-principal.jpg
+
+6. ATUALIZE O NAVEGADOR
+   - Pressione Ctrl + F5 (força atualização)
+   - A nova imagem aparecerá em alta qualidade!
+
+═══════════════════════════════════════════════════════════════
+  CHECKLIST:
+═══════════════════════════════════════════════════════════════
+
+☐ Imagem tem pelo menos 1920x1080 pixels
+☐ Arquivo tem entre 200KB e 1MB
+☐ Formato é JPG
+☐ Nome é exatamente: banner-principal.jpg
+☐ Imagem foi otimizada (TinyJPG ou Squoosh)
+☐ Imagem está nesta pasta: images/hero/
+☐ Atualizei o navegador com Ctrl + F5
+
+═══════════════════════════════════════════════════════════════
+  EXEMPLO DE TAMANHOS:
+═══════════════════════════════════════════════════════════════
+
+❌ RUIM: 800x600px = 30KB (sua imagem atual)
+✅ BOM: 1920x1080px = 300KB
+✅ ÓTIMO: 2560x1440px = 500KB
+✅ EXCELENTE: 3840x2160px = 800KB (4K)
+
+═══════════════════════════════════════════════════════════════
+
+IMPORTANTE: O CSS já está configurado corretamente!
+O problema é APENAS o tamanho da imagem atual.
+Substitua por uma maior e a qualidade ficará perfeita! ✨
+
+═══════════════════════════════════════════════════════════════

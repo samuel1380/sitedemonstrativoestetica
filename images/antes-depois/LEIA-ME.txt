@@ -1,0 +1,26 @@
+═══════════════════════════════════════════════════════════════
+  ADICIONE AS FOTOS DE ANTES E DEPOIS NESTA PASTA
+═══════════════════════════════════════════════════════════════
+
+Coloque 6 imagens (3 pares) com os seguintes nomes EXATOS:
+
+PAR 1 - HARMONIZAÇÃO FACIAL:
+✓ harmonizacao-antes.jpg
+✓ harmonizacao-depois.jpg
+
+PAR 2 - BOTOX:
+✓ botox-antes.jpg
+✓ botox-depois.jpg
+
+PAR 3 - PEELING:
+✓ peeling-antes.jpg
+✓ peeling-depois.jpg
+
+IMPORTANTE:
+- Mesma pessoa, mesmo ângulo em cada par
+- Tamanho recomendado: 1000x800px cada
+- Formato: JPG
+- Qualidade: Alta resolução
+- Iluminação similar nas duas fotos
+
+Essas imagens serão usadas no slider interativo de comparação.

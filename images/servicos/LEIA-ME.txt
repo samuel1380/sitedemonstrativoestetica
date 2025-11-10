@@ -1,0 +1,18 @@
+═══════════════════════════════════════════════════════════════
+  ADICIONE AS IMAGENS DOS SERVIÇOS NESTA PASTA
+═══════════════════════════════════════════════════════════════
+
+Coloque 6 imagens com os seguintes nomes EXATOS:
+
+✓ botox.jpg
+✓ harmonizacao.jpg
+✓ peeling.jpg
+✓ criolipolise.jpg
+✓ depilacao-laser.jpg
+✓ micropigmentacao.jpg
+
+Tamanho recomendado: 800x600px
+Formato: JPG ou PNG
+Qualidade: Alta resolução
+
+As imagens aparecerão como fundo dos cards de serviços com efeito de sobreposição elegante.

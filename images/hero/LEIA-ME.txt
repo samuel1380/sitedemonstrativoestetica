@@ -1,0 +1,20 @@
+═══════════════════════════════════════════════════════════════
+  ADICIONE A IMAGEM DO BANNER PRINCIPAL NESTA PASTA
+═══════════════════════════════════════════════════════════════
+
+Coloque 1 imagem com o nome EXATO:
+
+✓ banner-principal.jpg
+
+Sugestões de conteúdo:
+- Cliente feliz após tratamento
+- Ambiente elegante da clínica
+- Profissional realizando procedimento
+- Resultado de tratamento (close-up)
+
+Tamanho recomendado: 1920x1080px (Full HD)
+Formato: JPG (otimizado para web)
+Qualidade: Alta resolução
+Peso máximo: 500KB (use TinyPNG.com para otimizar)
+
+Esta imagem será o fundo do banner principal (primeira seção do site).

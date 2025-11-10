@@ -1,0 +1,162 @@
+═══════════════════════════════════════════════════════════════════
+  INSTRUÇÕES PARA ADICIONAR IMAGENS AO SITE - CLÍNICA BELLA VITA
+═══════════════════════════════════════════════════════════════════
+
+📁 ESTRUTURA DE PASTAS CRIADA:
+
+PagViva/
+├── index.html (arquivo principal do site)
+├── images/
+│   ├── servicos/          → Imagens dos 6 serviços
+│   ├── antes-depois/      → Fotos de antes e depois dos tratamentos
+│   ├── sobre/             → Imagens da seção "Quem Somos"
+│   ├── hero/              → Imagem de fundo do banner principal
+│   └── depoimentos/       → Fotos das clientes (opcional)
+
+
+═══════════════════════════════════════════════════════════════════
+  1. IMAGENS DOS SERVIÇOS (images/servicos/)
+═══════════════════════════════════════════════════════════════════
+
+Adicione 6 imagens com os seguintes nomes EXATOS:
+
+📸 botox.jpg
+   - Foto de aplicação de botox ou resultado
+   - Tamanho recomendado: 800x600px
+   - Formato: JPG ou PNG
+
+📸 harmonizacao.jpg
+   - Foto de harmonização facial ou resultado
+   - Tamanho recomendado: 800x600px
+   - Formato: JPG ou PNG
+
+📸 peeling.jpg
+   - Foto de tratamento de peeling ou pele renovada
+   - Tamanho recomendado: 800x600px
+   - Formato: JPG ou PNG
+
+📸 criolipolise.jpg
+   - Foto do equipamento ou resultado de criolipólise
+   - Tamanho recomendado: 800x600px
+   - Formato: JPG ou PNG
+
+📸 depilacao-laser.jpg
+   - Foto de depilação a laser ou resultado
+   - Tamanho recomendado: 800x600px
+   - Formato: JPG ou PNG
+
+📸 micropigmentacao.jpg
+   - Foto de micropigmentação de sobrancelhas
+   - Tamanho recomendado: 800x600px
+   - Formato: JPG ou PNG
+
+
+═══════════════════════════════════════════════════════════════════
+  2. IMAGENS ANTES E DEPOIS (images/antes-depois/)
+═══════════════════════════════════════════════════════════════════
+
+Adicione 6 imagens (3 pares de antes/depois):
+
+📸 harmonizacao-antes.jpg
+📸 harmonizacao-depois.jpg
+   - Par de fotos mostrando resultado de harmonização facial
+   - Tamanho recomendado: 1000x800px cada
+   - Mesma pessoa, mesmo ângulo
+
+📸 botox-antes.jpg
+📸 botox-depois.jpg
+   - Par de fotos mostrando resultado de botox
+   - Tamanho recomendado: 1000x800px cada
+   - Mesma pessoa, mesmo ângulo
+
+📸 peeling-antes.jpg
+📸 peeling-depois.jpg
+   - Par de fotos mostrando resultado de peeling
+   - Tamanho recomendado: 1000x800px cada
+   - Mesma pessoa, mesmo ângulo
+
+
+═══════════════════════════════════════════════════════════════════
+  3. IMAGENS DA SEÇÃO SOBRE (images/sobre/)
+═══════════════════════════════════════════════════════════════════
+
+Adicione 3 imagens representando os valores da clínica:
+
+📸 excelencia.jpg
+   - Foto da equipe, profissionais ou equipamentos
+   - Tamanho recomendado: 600x400px
+   - Formato: JPG ou PNG
+
+📸 personalizacao.jpg
+   - Foto de atendimento personalizado ou consulta
+   - Tamanho recomendado: 600x400px
+   - Formato: JPG ou PNG
+
+📸 confianca.jpg
+   - Foto do ambiente acolhedor da clínica
+   - Tamanho recomendado: 600x400px
+   - Formato: JPG ou PNG
+
+
+═══════════════════════════════════════════════════════════════════
+  4. IMAGEM DO BANNER PRINCIPAL (images/hero/)
+═══════════════════════════════════════════════════════════════════
+
+📸 banner-principal.jpg
+   - Foto de alta qualidade para o banner inicial
+   - Sugestão: cliente feliz, ambiente da clínica ou resultado
+   - Tamanho recomendado: 1920x1080px (Full HD)
+   - Formato: JPG (otimizado para web)
+
+
+═══════════════════════════════════════════════════════════════════
+  5. FOTOS DAS CLIENTES - DEPOIMENTOS (images/depoimentos/) [OPCIONAL]
+═══════════════════════════════════════════════════════════════════
+
+📸 cliente1.jpg
+📸 cliente2.jpg
+📸 cliente3.jpg
+📸 cliente4.jpg
+   - Fotos das clientes que deram depoimentos
+   - Tamanho recomendado: 300x300px (quadradas)
+   - Formato: JPG ou PNG
+
+
+═══════════════════════════════════════════════════════════════════
+  DICAS IMPORTANTES:
+═══════════════════════════════════════════════════════════════════
+
+✓ Use imagens de ALTA QUALIDADE e bem iluminadas
+✓ Certifique-se de ter AUTORIZAÇÃO para usar as fotos
+✓ Otimize as imagens antes de adicionar (use TinyPNG.com)
+✓ Mantenha os NOMES EXATOS dos arquivos conforme listado acima
+✓ Use preferencialmente formato JPG para fotos (menor tamanho)
+✓ Use PNG apenas para imagens com transparência
+✓ Evite imagens muito pesadas (máximo 500KB cada)
+
+
+═══════════════════════════════════════════════════════════════════
+  BANCOS DE IMAGENS GRATUITOS (caso precise):
+═══════════════════════════════════════════════════════════════════
+
+• Unsplash.com - Fotos profissionais gratuitas
+• Pexels.com - Grande variedade de imagens
+• Freepik.com - Imagens e vetores (alguns gratuitos)
+• Pixabay.com - Fotos e ilustrações livres
+
+
+═══════════════════════════════════════════════════════════════════
+  APÓS ADICIONAR AS IMAGENS:
+═══════════════════════════════════════════════════════════════════
+
+1. Abra o arquivo index.html no navegador
+2. Verifique se todas as imagens aparecem corretamente
+3. Se alguma imagem não aparecer, confira o nome do arquivo
+4. Teste a responsividade (F12 → modo mobile)
+
+
+═══════════════════════════════════════════════════════════════════
+
+Qualquer dúvida, os nomes dos arquivos estão comentados no código HTML!
+
+Boa sorte com o site! 🎉

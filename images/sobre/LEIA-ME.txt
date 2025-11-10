@@ -1,0 +1,20 @@
+═══════════════════════════════════════════════════════════════
+  ADICIONE AS IMAGENS DA SEÇÃO "SOBRE" NESTA PASTA
+═══════════════════════════════════════════════════════════════
+
+Coloque 3 imagens com os seguintes nomes EXATOS:
+
+✓ excelencia.jpg
+  Sugestão: Foto da equipe, profissionais ou equipamentos modernos
+
+✓ personalizacao.jpg
+  Sugestão: Foto de atendimento personalizado ou consulta individual
+
+✓ confianca.jpg
+  Sugestão: Foto do ambiente acolhedor da clínica ou recepção
+
+Tamanho recomendado: 600x400px
+Formato: JPG ou PNG
+Qualidade: Alta resolução
+
+Essas imagens representam os valores da clínica.
